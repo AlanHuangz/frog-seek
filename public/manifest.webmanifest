@@ -1,0 +1,19 @@
+{
+  "name": "蛙蛙尋聲 FrogSeek · 親子青蛙辨識與叫聲圖鑑",
+  "short_name": "蛙蛙尋聲",
+  "description": "融合拍照識蛙與聽聲辨蛙的離線親子自然圖鑑 App，拍下青蛙立刻聽牠怎麼叫！",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f9f2",
+  "theme_color": "#1e4d35",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
