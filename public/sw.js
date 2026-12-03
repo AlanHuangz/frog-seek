@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'frogseek-offline-v2';
+const CACHE_VERSION = 'frogseek-offline-v3';
 const MODEL_CACHE = 'frogseek-models-v1';
 
 const FROG_IDS = [
@@ -20,6 +20,26 @@ const FROG_IDS = [
   'lithobates-catesbeianus',
   'hyla-chinensis',
   'bufo-bankorensis',
+  'rhinella-marina',
+  'eleutherodactylus-planirostris',
+  'microhyla-butleri',
+  'micryletta-steinegeri',
+  'hoplobatrachus-rugulosus',
+  'limnonectes-fujianensis',
+  'pelophylax-fukienensis',
+  'hylarana-taipehensis',
+  'rana-longicrus',
+  'rana-sauteri',
+  'nidirana-okinavana',
+  'buergeria-robusta',
+  'buergeria-otai',
+  'kurixalus-eiffingeri',
+  'kurixalus-wangi',
+  'kurixalus-berylliniris',
+  'zhangixalus-prasinatus',
+  'zhangixalus-arvalis',
+  'zhangixalus-aurantiventris',
+  'fejervarya-cancrivora',
 ];
 
 const CORE_ASSETS = [

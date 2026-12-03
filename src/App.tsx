@@ -149,7 +149,7 @@ export const App: React.FC = () => {
       {isOffline && (
         <div className="offline-live-banner">
           <WifiOff size={15} />
-          <span>目前為離線模式：18 種青蛙圖鑑、離線叫聲與已快取的 BioCLIP 識圖皆可照常使用！</span>
+          <span>目前為離線模式：台灣全套 {FROGS_DATA.length} 種青蛙圖鑑、離線叫聲與已快取的 BioCLIP 識圖皆可照常使用！</span>
         </div>
       )}
 

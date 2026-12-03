@@ -329,7 +329,7 @@ export const IdentifyStage: React.FC<IdentifyStageProps> = ({
     if (!recordedBlob || !recordedUrl) return;
     setErrorMsg(null);
     if (isOffline) {
-      setErrorMsg('目前為離線狀態，無法連線雲端 AI 聽聲；但您可以直接回放剛才的錄音，並點下方「聽起來像哪種聲音」離線播放 18 種原音比對！');
+      setErrorMsg(`目前為離線狀態，無法連線雲端 AI 聽聲；但您可以直接回放剛才的錄音，並點下方「聽起來像哪種聲音」離線播放台灣全套 ${FROGS_DATA.length} 種原音比對！`);
       return;
     }
     if (!apiKey.trim()) {
@@ -411,14 +411,14 @@ export const IdentifyStage: React.FC<IdentifyStageProps> = ({
             <CheckCircle2 size={18} />
             <div>
               <strong>離線完整包已就緒！</strong>
-              <span>18 種青蛙照片、叫聲與 AI 拍照辨識皆已快取，出門沒網路也能直接用</span>
+              <span>台灣全套 {FROGS_DATA.length} 種青蛙照片、叫聲與 AI 拍照辨識皆已快取，出門沒網路也能直接用</span>
             </div>
           </div>
         ) : (
           <div className="offline-prep-idle-row">
             <div className="offline-prep-text">
               <strong>✈️ 想帶去公園／山邊「完全離線」使用？</strong>
-              <span>先在有 Wi-Fi 時點一次下載離線模型＋18 種蛙鳴，出門免連筆電、沒訊號也能拍！</span>
+              <span>先在有 Wi-Fi 時點一次下載離線模型＋台灣全套 {FROGS_DATA.length} 種蛙鳴，出門免連筆電、沒訊號也能拍！</span>
             </div>
             <button
               type="button"

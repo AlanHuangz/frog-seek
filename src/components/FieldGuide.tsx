@@ -40,13 +40,13 @@ export const FieldGuide: React.FC<FieldGuideProps> = ({ discoveries, onSelectFro
   const rankTitle =
     discoveredCount === 0
       ? '見習小探險家'
-      : discoveredCount < 4
+      : discoveredCount < 6
       ? '青蛙小偵探'
-      : discoveredCount < 9
-      ? '池塘音樂家'
       : discoveredCount < 15
+      ? '池塘音樂家'
+      : discoveredCount < 28
       ? '濕地生態達人'
-      : '台灣賞蛙大博士';
+      : '台灣 38 蛙大博士';
 
   const filteredFrogs = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -116,8 +116,8 @@ export const FieldGuide: React.FC<FieldGuideProps> = ({ discoveries, onSelectFro
         </div>
         <p className="collection-sub">
           {discoveredCount === 0
-            ? '18 種台灣常見蛙類照片與叫聲皆已內建可離線播放！點卡片右下角喇叭就能直接聽叫聲。'
-            : `太棒了！你們已經認識了 ${discoveredCount} 種青蛙，繼續收集身邊的蛙鳴夥伴吧！`}
+            ? `台灣全套 ${FROGS_DATA.length} 種青蛙照片與真實叫聲皆已內建可離線播放！點卡片右下角喇叭就能直接聽叫聲。`
+            : `太棒了！你們已經認識了 ${discoveredCount} 種青蛙，繼續收集台灣全套 ${FROGS_DATA.length} 種蛙鳴夥伴吧！`}
         </p>
       </div>
 

@@ -92,7 +92,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
               <strong>離線完整包（免連筆電、沒訊號也能用）</strong>
             </div>
             <p className="settings-desc">
-              一次將 <strong>18 種台灣青蛙照片、離線叫聲錄音、BioCLIP 辨識模型</strong> 存入手機快取，之後開啟飛航模式也能拍照辨識並播放叫聲！
+              一次將 <strong>台灣全套 38 種青蛙照片、離線叫聲錄音、BioCLIP 辨識模型</strong> 存入手機快取，之後開啟飛航模式也能拍照辨識並播放叫聲！
             </p>
             {downloadingOffline ? (
               <div className="offline-prep-progress">
@@ -128,7 +128,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
             </div>
             <p className="settings-desc">
               <strong>拍照識蛙已內建免費離線 BioCLIP 模型，不填 Key 也能直接辨識！</strong>
-              若想額外開啟「AI 自動聽錄音辨蛙」或辨識 18 種以外的全球罕見蛙種，可免費領取並填入 Google Gemini API Key（只保存在您的手機瀏覽器）。
+              若想額外開啟「AI 自動聽錄音辨蛙」或辨識台灣 38 種以外的全球罕見蛙種，可免費領取並填入 Google Gemini API Key（只保存在您的手機瀏覽器）。
             </p>
 
             <a

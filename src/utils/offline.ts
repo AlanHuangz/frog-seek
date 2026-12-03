@@ -1,6 +1,6 @@
 import { FROGS_DATA } from '../data/frogs';
 
-const OFFLINE_READY_KEY = 'frogseek_offline_pack_ready_v2';
+const OFFLINE_READY_KEY = 'frogseek_offline_pack_ready_v3';
 
 export function isOfflinePackReady(): boolean {
   try {
@@ -18,9 +18,9 @@ export async function prepareFullOfflinePack(
     ...FROGS_DATA.map((f) => f.sounds[0]?.url).filter(Boolean) as string[],
   ];
 
-  // Step 1: Warm Cache Storage with all 18 local photos + 18 local frog calls (0% -> 25%)
+  // Step 1: Warm Cache Storage with all 38 local photos + 38 local frog calls (0% -> 25%)
   if ('caches' in window) {
-    const cache = await caches.open('frogseek-offline-v2');
+    const cache = await caches.open('frogseek-offline-v3');
     for (let i = 0; i < mediaUrls.length; i++) {
       const url = mediaUrls[i];
       try {
@@ -34,7 +34,7 @@ export async function prepareFullOfflinePack(
       const pct = Math.round(((i + 1) / mediaUrls.length) * 25);
       onProgress({
         percent: pct,
-        message: `正在快取 18 種台灣青蛙照片與離線叫聲 (${i + 1}/${mediaUrls.length})…`,
+        message: `正在快取台灣全套 ${FROGS_DATA.length} 種青蛙照片與離線叫聲 (${i + 1}/${mediaUrls.length})…`,
       });
     }
   }

@@ -123,7 +123,7 @@ export async function identifyFrogLocallyWithBioClip(
   onProgress?.({
     stage: 'inferring',
     percent: 100,
-    message: '正在用內建 BioCLIP 模型離線比對 18 種台灣常見青蛙…',
+    message: `正在用內建 BioCLIP 模型離線比對台灣全套 ${FROGS_DATA.length} 種青蛙…`,
   });
 
   const img = await RawImage.fromURL(previewDataUrl);

@@ -13,17 +13,26 @@ export function findLocalFrog(scientificName?: string, commonName?: string): Fro
 
     const synonymMap: Record<string, string> = {
       'buergeria choui': 'buergeria-japonica',
-      'buergeria robusta': 'odorrana-swinhoana',
       'sylvirana guentheri': 'sylvirana-guentheri',
       'hylarana guentheri': 'sylvirana-guentheri',
       'sylvirana latouchii': 'hylarana-latouchii',
       'babina adenopleura': 'nidirana-adenopleura',
+      'babina okinavana': 'nidirana-okinavana',
       'rana catesbeiana': 'lithobates-catesbeianus',
       'rhacophorus moltrechti': 'zhangixalus-moltrechti',
       'rhacophorus taipeianus': 'zhangixalus-taipeianus',
+      'rhacophorus prasinatus': 'zhangixalus-prasinatus',
+      'rhacophorus arvalis': 'zhangixalus-arvalis',
+      'rhacophorus aurantiventris': 'zhangixalus-aurantiventris',
       'fejervarya kawamurai': 'fejervarya-limnocharis',
+      'fejervarya moodiei': 'fejervarya-cancrivora',
       'microhyla ornata': 'microhyla-fissipes',
       'bufo melanostictus': 'duttaphrynus-melanostictus',
+      'bufo marinus': 'rhinella-marina',
+      'hoplobatrachus rugulosus': 'hoplobatrachus-rugulosus',
+      'limnonectes kuhlii': 'limnonectes-fujianensis',
+      'rana plancyi': 'pelophylax-fukienensis',
+      'rana taipehensis': 'hylarana-taipehensis',
     };
     const mappedId = synonymMap[sci];
     if (mappedId) {
